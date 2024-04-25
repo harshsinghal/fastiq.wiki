@@ -2,7 +2,7 @@
 
 
 ## Goal
-The goal of FastIQ is to be a free and open-source product that can be deployed without a server, runs fully in the browser and lets people get started with GenAI for their tasks quickly. 
+The goal of FastIQ is to be a free and open-source product that can be deployed without a server (just drop the folder into Netlify), runs fully in the browser and lets people get started with GenAI for their tasks quickly. 
 
 ## Roadmap
 All development will be done in the public Github repository.
